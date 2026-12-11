@@ -32,9 +32,10 @@
     "2023": 0.0027,
     "2024": 0.0055,
     "2025": 0.0052,
-    "2026": 0.0049
+    "2026": 0.0049,
+    "2027": 0.0052
   },
-  "checkedAt": "2026-12-10T01:18:38.008779+00:00",
+  "checkedAt": "2026-12-11T04:11:26.021155+00:00",
   "sourceUrl": "https://portal.ct.gov/dob/rental-security-deposits/rental-security-deposits/deposit-index-and-interest-rates",
-  "excelUrl": "https://portal.ct.gov/-/media/dob/rental-security-deposits/interestcalculationtable.xls?rev=00c5ccbef91f482cae88997ba51bdbf1&hash=A821ACD2B3E4D90E493A96F1A1B4EA98"
+  "excelUrl": "https://portal.ct.gov/-/media/dob/rental-security-deposits/interestcalculationtable.xls?rev=99877fc573234b39a460c8087e847876&hash=CBD70A1BFD5FBDE5EE666D3AB25FB560"
 }
